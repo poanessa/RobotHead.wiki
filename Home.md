@@ -11,18 +11,26 @@ alt="Blink Demo" width="240" height="180" border="10" /></a>
 <p>
 This demo shows the use of genetic algorthms to advist the opening of the eyelids based on brightness.  
 
-<h3>Genetic Algorithm Blink Demo</h3>
+<h3>Inital Lip Mechanism Demo</h3>
 <p>
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=1BuT109lKMU
 " target="_blank"><img src="http://img.youtube.com/vi/1BuT109lKMU/0.jpg" 
-alt="Blink Demo" width="240" height="180" border="10" /></a>
+alt="Lip Demo1" width="240" height="180" border="10" /></a>
 <p>
 This demo shows the inital programing and mechanism of the 3D printed lips designed by Tuna Poanessa. 
 
+<h3>Lip Mechanism Full Demo</h3>
+<p>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=1BuT109lKMU
+" target="_blank"><img src="http://img.youtube.com/vi/1BuT109lKMU/0.jpg" 
+alt="Lip Demo1" width="240" height="180" border="10" /></a>
+<p>
+This demo shows the capabilities of the 3D printed lips designed by Tuna Poanessa.  This demo loop was programed by Daiel Diaz. 
+
 <h3>Eye, Eyelid, and Mouth Mechanism Demo</h3>
 <p>
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=3q_iGkdwtBM
-" target="_blank"><img src="http://img.youtube.com/vi/3q_iGkdwtBM/0.jpg" 
-alt="Demo1" width="240" height="180" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=KFb7J4Y53D8
+" target="_blank"><img src="http://img.youtube.com/vi/KFb7J4Y53D8/0.jpg" 
+alt="Lip Demo2" width="240" height="180" border="10" /></a>
 <p>
 This demo shows the inital programing of realistic speech movements of the lips.
